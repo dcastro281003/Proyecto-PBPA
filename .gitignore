@@ -1,0 +1,19 @@
+# Artefactos de compilacion
+build/
+*.o
+*.out
+recomendador
+
+# Secretos / configuracion local
+.env
+*.key
+
+# Posters descargados en pruebas
+*.jpg
+*.png
+
+# Editores / SO
+.vscode/
+.idea/
+*.swp
+.DS_Store
